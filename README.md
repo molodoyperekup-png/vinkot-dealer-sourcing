@@ -33,3 +33,10 @@
 **В наличие для перепродажи.** Сравните цену после торга, срок продажи, затраты на подготовку и стоимость задержки. [Разбор для автосалона с пробегом](https://vinkot.pro/dealer/prodazha-avto).
 
 [Обсудить поставки с VINKOT](https://vinkot.pro/dealer?utm_source=github&utm_medium=referral&utm_campaign=dealer_sourcing&utm_content=contact) · [Официальные контакты и адрес офиса](https://vinkot.pro/contact)
+
+
+## Как зафиксировать требования к осмотру
+
+Покупатель планирует возить коляску в багажнике. Фото открытой крышки не покажет, пройдёт ли коляска между арками. Перед выездом отправьте исполнителю размеры сложенной коляски, попросите снять рулетку в самом узком месте и заранее определите, при каком результате сделку приостанавливаете.
+
+[Пример задания с критериями отказа от выкупа](https://vinkot.pro/blog/research/zadanie-na-osmotr-avto-dlya-klienta?utm_source=github&utm_medium=referral&utm_campaign=dealer_sourcing&utm_content=example)
